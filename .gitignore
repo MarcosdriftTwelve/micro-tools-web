@@ -1,0 +1,86 @@
+# === STUDIO OPS GLOBAL GITIGNORE (START) ===
+# Áudio / REAPER
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.aiff
+*.reapeaks
+*.rpp-bak
+*.rpp-undo
+
+# Vídeo / VFX / 3D
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.exr
+*.dpx
+*.psd
+*.drp
+*.blend
+*.blend1
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.usd*
+*.abc
+.godot/
+
+# Pesos IA & Packs
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.sf2
+sample_packs/
+sample_libraries/
+soundfonts/
+vocals/
+references/
+renders/
+tracks/
+
+# Ambientes / Temp
+.venv*/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+tmp/
+temp/
+_quarantine*/
+_archive*/
+# === STUDIO OPS GLOBAL GITIGNORE (END) ===
+# === STUDIO OPS EXTRA BINARY/BUILD GUARD ===
+*.exe
+*.dll
+*.lib
+*.a
+*.exp
+*.zip
+*.rar
+*.7z
+*.uasset
+*.umap
+*.rbxl
+*.rbxlx
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+dist/
+build/
+.next/
+out/
+previews/
+outputs/
+exports/
+renders_prontos/
+kits_reais_abordagem/
